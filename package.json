@@ -2,6 +2,7 @@
   "name": "citenet",
   "version": "0.3.0",
   "private": true,
+  "packageManager": "bun@1.4.0",
   "scripts": {
     "dev": "vite",
     "build": "vue-tsc --noEmit && vite build",
